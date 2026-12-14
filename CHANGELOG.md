@@ -10,6 +10,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- The links of the README are absolute, built from the URL of the repository: the
+  README is also the description of the package on PyPI, where the relative links to
+  `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `CITATION.cff` and `LICENSE.txt` led to a
+  404. A comment at the top of the README reminds to keep every link and image
+  absolute.
+
 ## [0.2.0] - 2026-11-01
 
 ### Added

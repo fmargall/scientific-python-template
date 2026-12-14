@@ -105,6 +105,21 @@ if [[ -f .github/codecov.yml ]]; then
     uvx check-jsonschema --schemafile https://json.schemastore.org/codecov.json .github/codecov.yml
 fi
 
+step "Check that the links and images of the README are absolute, as PyPI requires"
+uv run --no-sync python - <<'EOF'
+import re
+from pathlib import Path
+
+readme = re.sub(r"<!--.*?-->", "", Path("README.md").read_text(encoding="utf-8"), flags=re.S)
+targets = re.findall(r"\]\(\s*<?([^)\s>]+)", readme)  # [text](target)
+targets += re.findall(r"^\s*\[[^\]]+\]:\s*<?(\S+?)>?\s*$", readme, flags=re.M)  # [ref]: target
+targets += re.findall(r"""\b(?:src|href|srcset)\s*=\s*["']([^"'\s]+)""", readme)  # HTML
+relative = [t for t in targets if not re.match(r"(https://|http://|mailto:|#)", t)]
+if relative:
+    raise SystemExit(f"error: relative links or images in README.md: {relative}")
+print(f"{len(targets)} links and images, all absolute")
+EOF
+
 step "Lint the workflows"
 # actionlint does not know the self-repository syntax "$/" yet: rhysd/actionlint#732
 uvx --from actionlint-py actionlint -ignore 'reusable workflow call "\$/'
