@@ -10,13 +10,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- New pages in the documentation: "Getting started", with the installation and a first
+  example, then the changelog, the contributing guide, the citation metadata and the
+  license, included from the files of the repository. Projects generated before this
+  version keep their `docs/index.md`: add `getting-started`, `changelog`,
+  `contributing`, `citation` and `license` to its table of contents, or the build of
+  the documentation fails. `docs/getting-started.md` belongs to the project:
+  `copier update` never changes it.
+- Math in the Markdown pages of the documentation, with the `dollarmath` and `amsmath`
+  extensions of MyST: `$inline$`, `$$display$$` and the LaTeX environments.
+- A `Documentation` link to the GitHub Pages site in the metadata of the package,
+  shown on PyPI.
+
 ### Fixed
 
 - The links of the README are absolute, built from the URL of the repository: the
   README is also the description of the package on PyPI, where the relative links to
   `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `CITATION.cff` and `LICENSE.txt` led to a
   404. A comment at the top of the README reminds to keep every link and image
-  absolute.
+  absolute. The links of `CONTRIBUTING.md` are absolute too, as it is included in
+  the documentation.
 
 ## [0.2.0] - 2026-11-01
 

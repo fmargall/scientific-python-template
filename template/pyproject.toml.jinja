@@ -1,4 +1,5 @@
 {%- from "macros/quote.jinja" import q -%}
+{%- from "macros/urls.jinja" import pages_url -%}
 [build-system]
 requires = ["setuptools >= 77", "setuptools-scm >= 8"]
 build-backend = "setuptools.build_meta"
@@ -38,6 +39,7 @@ dependencies = []
 
 [project.urls]
 Homepage = {{ q(homepage_url or repository_url) }}
+Documentation = {{ q(pages_url(repository_url)) }}
 Repository = {{ q(repository_url) }}
 Issues = {{ q(repository_url ~ "/issues") }}
 Changelog = {{ q(repository_url ~ "/blob/main/CHANGELOG.md") }}

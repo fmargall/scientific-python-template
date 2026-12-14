@@ -1,13 +1,13 @@
 # Contributing to {{ project_name }}
 
 Thank you for your interest in {{ project_name }}! Everyone taking part in the project is
-expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+expected to follow the [Code of Conduct]({{ repository_url }}/blob/main/CODE_OF_CONDUCT.md).
 
 ## Reporting Bugs and Requesting Features
 
 Open an [issue]({{ repository_url }}/issues), with a minimal example reproducing the bug when
 there is one. Security vulnerabilities must not be reported in public issues: see the
-[Security Policy](SECURITY.md) instead.
+[Security Policy]({{ repository_url }}/blob/main/SECURITY.md) instead.
 
 ## Setting Up a Development Environment
 
@@ -76,8 +76,8 @@ Upgrade the locked versions with `uv lock --upgrade` (or
 
 1. Create a branch from `main`.
 2. Make your changes, with tests for any new behavior.
-3. Describe user-visible changes in [`CHANGELOG.md`](CHANGELOG.md), under `[Unreleased]`.
-4. Record a significant decision as an ADR in [`docs/adr/`](docs/adr/README.md).
+3. Describe user-visible changes in [`CHANGELOG.md`][changelog], under `[Unreleased]`.
+4. Record a significant decision as an ADR in [`docs/adr/`][adr].
 5. Check that all the checks pass, then open a pull request, and fill in its checklist.
 
 Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/),
@@ -120,4 +120,7 @@ the GitHub release.
 ## License
 
 By contributing, you agree that your contributions will be licensed under the
-[{{ license }}](LICENSE.txt) license of the project.
+[{{ license }}]({{ repository_url }}/blob/main/LICENSE.txt) license of the project.
+
+[adr]: {{ repository_url }}/blob/main/docs/adr/README.md
+[changelog]: {{ repository_url }}/blob/main/CHANGELOG.md

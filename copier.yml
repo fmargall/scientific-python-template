@@ -4,6 +4,7 @@ _min_copier_version: "9.0"
 # Written once, then owned by the project: `copier update` never changes them
 _skip_if_exists:
   - docs/index.md
+  - docs/getting-started.md
 
 # Shown at the end of `copier copy`: the steps the template cannot do itself,
 # because they run commands (which Copier only allows with --trust) or happen

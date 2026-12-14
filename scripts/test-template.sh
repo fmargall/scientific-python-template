@@ -88,7 +88,8 @@ def double(value: float) -> float:
 EOF
 uv sync --group docs
 uv run --no-sync sphinx-build -W --keep-going -b html docs docs/_build/html
-for page in index api "generated/$package.sample" "generated/$package.sample.Counter"; do
+for page in index getting-started api changelog contributing citation license \
+    "generated/$package.sample" "generated/$package.sample.Counter"; do
     test -f "docs/_build/html/$page.html" || { echo "error: docs/_build/html/$page.html is missing" >&2; exit 1; }
 done
 rm "src/$package/sample.py"
