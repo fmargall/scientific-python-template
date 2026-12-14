@@ -1,3 +1,8 @@
+<!-- This README is also the description of the package on PyPI, which displays it
+    without the other files of the repository: every link and image must be absolute.
+    Link to {{ repository_url }}/blob/main/<path>, and show the images
+    from https://raw.githubusercontent.com/{{ repository_url.split('/')[-2:] | join('/') }}/main/<path>. -->
+
 # {{ project_name }}
 
 [![CI][ci-badge]][ci-workflow]
@@ -24,18 +29,18 @@ print({{ package_name }}.__version__)
 ## Contributing
 
 Bug reports, questions and contributions are welcome: see the
-[contributing guide](CONTRIBUTING.md) to set up a development environment. Everyone taking
-part in the project is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+[contributing guide][contributing] to set up a development environment. Everyone taking
+part in the project is expected to follow the [Code of Conduct][code-of-conduct].
 
 ## Citation
 
 If you use {{ project_name }} in your research, please cite it with the metadata of
-[`CITATION.cff`](CITATION.cff), also available through the "Cite this repository" button
+[`CITATION.cff`][citation], also available through the "Cite this repository" button
 of GitHub.
 
 ## License
 
-{{ project_name }} is distributed under the [{{ license }}](LICENSE.txt) license.
+{{ project_name }} is distributed under the [{{ license }}][license] license.
 
 ---
 
@@ -49,5 +54,9 @@ of GitHub.
 [ci-workflow]: {{ repository_url }}/actions/workflows/ci.yml
 [docs-badge]: {{ repository_url }}/actions/workflows/docs.yml/badge.svg
 [docs]: {{ "https://" ~ repository_url.split("/")[-2] | lower ~ ".github.io/" ~ repository_url.split("/")[-1] ~ "/" }}
+[contributing]: {{ repository_url }}/blob/main/CONTRIBUTING.md
+[code-of-conduct]: {{ repository_url }}/blob/main/CODE_OF_CONDUCT.md
+[citation]: {{ repository_url }}/blob/main/CITATION.cff
+[license]: {{ repository_url }}/blob/main/LICENSE.txt
 [copier]: https://github.com/copier-org/copier
 [template]: https://github.com/fmargall/scientific-python-template
