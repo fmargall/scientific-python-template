@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-14
+
 ### Added
 
 - New pages in the documentation: "Getting started", with the installation and a first
@@ -100,7 +102,8 @@ Initial release.
   `scripts/configure-github.sh` to configure the GitHub repository.
 - `.copier-answers.yml`, so that projects can be updated with `copier update`.
 
-[unreleased]: https://github.com/fmargall/scientific-python-template/compare/v0.2.0...HEAD
+[unreleased]: https://github.com/fmargall/scientific-python-template/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/fmargall/scientific-python-template/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/fmargall/scientific-python-template/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/fmargall/scientific-python-template/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/fmargall/scientific-python-template/compare/v0.1.0...v0.1.1
