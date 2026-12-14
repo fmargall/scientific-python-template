@@ -5,9 +5,14 @@
     "url": "https://fmargall.github.io/scientific-python-template/dev/"
   },
   {
-    "name": "0.2.0 (stable)",
-    "version": "0.2.0",
+    "name": "0.3.0 (stable)",
+    "version": "0.3.0",
     "url": "https://fmargall.github.io/scientific-python-template/stable/",
     "preferred": true
+  },
+  {
+    "name": "0.2.0",
+    "version": "0.2.0",
+    "url": "https://fmargall.github.io/scientific-python-template/0.2.0/"
   }
 ]
