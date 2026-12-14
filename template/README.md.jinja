@@ -1,3 +1,4 @@
+{%- from "macros/urls.jinja" import pages_url -%}
 <!-- This README is also the description of the package on PyPI, which displays it
     without the other files of the repository: every link and image must be absolute.
     Link to {{ repository_url }}/blob/main/<path>, and show the images
@@ -53,7 +54,7 @@ of GitHub.
 [ci-badge]: {{ repository_url }}/actions/workflows/ci.yml/badge.svg
 [ci-workflow]: {{ repository_url }}/actions/workflows/ci.yml
 [docs-badge]: {{ repository_url }}/actions/workflows/docs.yml/badge.svg
-[docs]: {{ "https://" ~ repository_url.split("/")[-2] | lower ~ ".github.io/" ~ repository_url.split("/")[-1] ~ "/" }}
+[docs]: {{ pages_url(repository_url) }}
 [contributing]: {{ repository_url }}/blob/main/CONTRIBUTING.md
 [code-of-conduct]: {{ repository_url }}/blob/main/CODE_OF_CONDUCT.md
 [citation]: {{ repository_url }}/blob/main/CITATION.cff

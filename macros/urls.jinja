@@ -1,0 +1,5 @@
+{#- URL of the GitHub Pages site of the repository, where docs.yml publishes the -#}
+{#- documentation: https://owner.github.io/repo/ (GitHub lowercases the owner)  -#}
+{%- macro pages_url(repository_url) -%}
+https://{{ repository_url.split("/")[-2] | lower }}.github.io/{{ repository_url.split("/")[-1] }}/
+{%- endmacro -%}
